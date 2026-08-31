@@ -160,7 +160,7 @@ Borrowers are segmented by home ownership status to explore customer profile dif
 
 ## 📊 Dashboard Preview
 
-![Bank Loan Analysis Dashboard](1.png)
+![Bank Loan Analysis Dashboard](Dashboard%20Preview/1.png)
 
 The Power BI dashboard provides interactive analysis of:
 
