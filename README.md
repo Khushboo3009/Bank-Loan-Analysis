@@ -184,7 +184,7 @@ The Power BI dashboard provides interactive analysis of:
 ### 1. Clone the Repository
 
 ```bash
-git clone <your-repository-url>
+git clone https://github.com/khushboo3009/Bank-Loan-Analysis.git
 cd Bank-Loan-Analysis
 ```
 
